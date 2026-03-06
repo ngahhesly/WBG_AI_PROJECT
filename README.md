@@ -9,7 +9,7 @@ This repository contains a framework utilizing Deep Learning (MLP & LSTM network
 ### 1. GaN Degradation Simulation & Parameter Extraction
 The physics engine generates realistic threshold voltage ($V_{th}$) degradation curves for simulated GaN devices. A trained Neural Network maps this noisy time-series data back to the core physical degradation parameters.
 
-![AI Prediction Accuracy](./results/Figure_1.png)
+![AI Prediction Accuracy](./results/GaN_AI_Analysis.png)
 *> **Figure 1:** (Left) Simulated lab data showing $V_{th}$ shifts over time under stress. (Right) The model's prediction of the maximum voltage shift ($V_{max}$) compared to the true simulated parameters.*
 
 ### 2. GaN HEMT Trapping Analysis: Physics vs. Model
